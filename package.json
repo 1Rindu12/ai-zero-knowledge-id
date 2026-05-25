@@ -1,0 +1,16 @@
+{
+  "name": "ai-zero-knowledge-id",
+  "version": "1.0.0",
+  "description": "AI-Powered Zero-Knowledge Identity Verification Protocol using Claude Sonnet 4",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "snarkjs": "^0.7.0",
+    "circomlibjs": "^0.1.7",
+    "ethers": "^6.8.0",
+    "dotenv": "^16.3.1"
+  }
+}
